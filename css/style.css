@@ -1,0 +1,293 @@
+@charset "utf-8";
+body{
+    background-color: #e9d9c0;
+    color: #333;
+    font-family: "Noto Sans JP", sans-serif;
+    line-height: 1.6;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 4.44%;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    z-index: 10;
+}
+.header_nav ul {
+    display: flex;
+    gap: 48px;
+}
+.logo {
+    width: 434px;
+}
+.header_nav a {
+color: #fff;
+font-family: "Alatsi", sans-serif;
+}
+
+
+.wrapper {
+    max-width: 1000px;
+    margin: 0 auto;       
+    padding: 0 10px;      
+    box-sizing: border-box;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.sec_ttl{
+    font-family: "Diplomata SC", serif;
+    font-size: 40px;
+    color: #d20202;
+    text-align: center;
+    margin-bottom: 40px;
+    letter-spacing: 0.05em;
+
+}
+
+.main-visual img {
+    width: 100%;
+}
+
+.lead{
+    padding: 100px 0 120px;
+    text-align: center;
+}
+
+.lead_en{
+    font-family: "Alatsi", sans-serif;
+    font-weight: 400;
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.lead_title{
+    font-size: 44px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+.lead_text{
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.about_wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 478px;
+}
+
+.about_img{
+    width: 440px;
+    height: 478px;
+    flex-shrink: 0;
+}
+
+.about_img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0 0 64px 0;
+}
+
+.about_body{
+    width: calc(100% - 440px - 60px);
+}
+
+.about_body .sec_ttl {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.about_subtitle{
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1.4;
+    margin-bottom: 24px;
+}
+.about_text{
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.menu{
+    margin-top: 144px;
+}
+.menu .wrapper{
+    min-height: 397px;
+}
+
+.menu_list{
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.menu_item{
+    width: 312px;
+}
+
+.menu_item img{
+    width: 312px;
+    height: 243px;
+    object-fit: cover;
+    border-radius: 0 40px 0 0;
+}
+
+.menu_item_title{
+    font-family: "Diplomata SC", serif;
+    font-size: 26px;
+    color: #d20202;
+    margin: -14px 0 12px 10px;
+    position: relative; 
+}
+
+.menu_item_text{
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.gallery{
+    margin-top: 144px;
+}
+
+.gallery_list{
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.gallery_list img{
+    width: 288px;
+    height: 240px;
+    object-fit: cover;
+}
+
+.event{
+    margin-top: 144px;
+}
+
+.event_box{
+    max-width: 1000px;
+    min-height: 156px;
+    background-color: #fff;
+    border: 1px solid #333;
+    padding: 32px 60px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.event_list {
+    width: 100%;
+    font-size: 20px;
+}
+
+.event_list li {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 16px;
+}
+
+.event_list li:last-child {
+    margin-bottom: 0;
+}
+
+.event_date {
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+    flex-shrink: 0; 
+}
+
+.access{
+    margin-top: 144px;
+}
+
+.access_map iframe{
+    width: 100%;
+    height: 450px;
+    display: block;
+    filter: grayscale(100%) invert(92%) contrast(83%);
+}
+
+.footer{
+    background-color: #fff;
+    padding: 70px 0 40px;
+}
+
+.footer_wrapper{
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+    margin-bottom: 50px;
+}
+
+.footer_logo {
+    width: 380px;
+    flex-shrink: 0;
+}
+
+.footer_logo img {
+    width: 100%;
+    height: auto; 
+    display: block;
+}
+
+.footer_info{
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.footer_info_row{
+    display: flex;
+    margin-bottom: 16px;
+}
+
+.footer_info_row:last-child{
+    margin-bottom: 0;
+}
+
+.footer_info_row dt{
+    width: 100px;
+    font-weight: 400;
+}
+
+.footer_info_row dd {
+    line-height: 1.5;
+}
+
+.copyright{
+    font-size: 12px;
+}
+
+.page_top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 125px; 
+}
+
+.page_top img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.page_top:hover {
+    opacity: 0.85;
+}
